@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- THE ONE BOW, reinforced. Every number below is copied from the strings
+       src/components/sprites/icons/bowGeometry.ts derives (BOW_STAVE_PATH,
+       BOW_STRING_POINTS, BOW_HEAD_POINTS, the two fletch polygons, BOW_GRIP),
+       in the icon set's own palette, so this card draws the same bow as the
+       bow icon, the Siege Workshop bench and the ranged regalia slot.
+
+       This file is a static asset: no emoji map and no component fix reaches
+       it, which is why it was flipped by hand in 7769caef and was still wrong.
+       It is measured now. src/components/sprites/icons/bowIcon.test.tsx renders
+       the relic drop card, reads this path off the card's own img, and holds
+       what is drawn here to bowRuleBreaks and to the primitive's proportions,
+       so an edit that drifts from the constants is red before it is a
+       screenshot. Change the constants and this file goes red with them: redraw
+       it from the new numbers rather than nudging these by eye.
+
+       What is this relic's own and not the primitive's: the two steel bands
+       wrapping the limbs and the glow at the head. Stronger Bows, not a bow. -->
+
+  <!-- Stave. One stroke, belly toward the archer off the left edge. -->
+  <path d="M11.8,3.4 Q31.8,16 11.8,28.6" fill="none" stroke="#7a5a3a" stroke-width="2.9" stroke-linecap="round"/>
+  <!-- Steel bands, wrapping the limbs where the curve passes (19.3, 9.7) and
+       (19.3, 22.3), each turned square to its own limb. -->
+  <rect x="17.2" y="8.95" width="4.2" height="1.5" rx="0.3" fill="#aabbcc" transform="rotate(-38.4 19.3 9.7)"/>
+  <rect x="17.2" y="21.55" width="4.2" height="1.5" rx="0.3" fill="#aabbcc" transform="rotate(38.4 19.3 22.3)"/>
+  <circle cx="19.3" cy="9.7" r="0.4" fill="#ffffff" opacity="0.3"/>
+  <circle cx="19.3" cy="22.3" r="0.4" fill="#ffffff" opacity="0.3"/>
+  <!-- Grip, straddling the apex. The shaft is drawn over it. -->
+  <rect x="20.2" y="13.2" width="3.2" height="5.6" rx="1.3" fill="#5a4a3a"/>
+  <!-- String, tip to nock to tip, on the archer's side of the tips. -->
+  <polyline points="11.8,3.4 5.4,16 11.8,28.6" fill="none" stroke="#8f8f9a" stroke-width="0.9" stroke-linejoin="round"/>
+  <!-- Power glow, under the head. -->
+  <ellipse cx="26" cy="16" rx="3.4" ry="1.7" fill="#ffaa33" opacity="0.16"/>
+  <!-- Shaft, from the nock to under the head. -->
+  <line x1="5.4" y1="16" x2="25" y2="16" stroke="#9a8860" stroke-width="1.7"/>
+  <!-- Head, past the stave: the arrow is through the bow. -->
+  <polygon points="28.6,16 23.4,13.1 23.4,18.9" fill="#c0c0d0"/>
+  <!-- Fletching, at the string. -->
+  <polygon points="9.6,16 4.2,13.3 4.2,16" fill="#cc3333"/>
+  <polygon points="9.6,16 4.2,18.7 4.2,16" fill="#aa2828"/>
+  <!-- Nock. -->
+  <circle cx="5.4" cy="16" r="0.85" fill="#4a3a2a"/>
+</svg>

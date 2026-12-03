@@ -1,0 +1,13 @@
+Fusion Pixel Font, the subsets in this folder's parent (fusion-pixel-10-zh.woff2,
+fusion-pixel-12-zh.woff2), cut from release 2026.10.25.
+
+Their internal names are kept as released: "Fusion Pixel 12px Prop zh-Hans" and
+"Fusion Pixel 10px Prop zh-Hans" (name IDs 1, 4 and 6). That is allowed because
+the release's own licence, FusionPixel-OFL.txt (LICENSE-OFL in the font's
+repository), declares no Reserved Font Name.
+
+An older notice shipped with the upstream glyphs,
+FusionPixel-upstream-BoutiqueBitmap9x9-OFL.txt, reads "with Reserved Font Name
+'Fusion Pixel'". If these subsets are ever cut again from a release whose
+LICENSE-OFL reserves that name, the OFL requires the subsets to be renamed
+(tools/fonts/subset-pixel-fonts.py would set the name table) before they ship.

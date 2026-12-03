@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Ancient rarity aura -->
+  <circle cx="16" cy="16" r="13" fill="#a860e0" opacity="0.05"/>
+  <!-- Rally glow -->
+  <ellipse cx="16" cy="16" rx="11" ry="12" fill="#cc3333" opacity="0.06"/>
+  <!-- Crossbar -->
+  <line x1="5" y1="6" x2="27" y2="6" stroke="#8B6914" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="5" y1="5.6" x2="27" y2="5.6" stroke="#c4984a" stroke-width="0.5" opacity="0.4" stroke-linecap="round"/>
+  <circle cx="5" cy="6" r="1.1" fill="#daa520"/>
+  <circle cx="27" cy="6" r="1.1" fill="#daa520"/>
+  <!-- Hanging cords -->
+  <line x1="9" y1="6" x2="9" y2="9" stroke="#8B6914" stroke-width="0.5"/>
+  <line x1="23" y1="6" x2="23" y2="9" stroke="#8B6914" stroke-width="0.5"/>
+  <!-- Banner cloth -->
+  <path d="M8,9 L24,9 L24,23 L20,26 L16,23 L12,26 L8,23Z" fill="#aa2222"/>
+  <path d="M9.2,10.2 L22.8,10.2 L22.8,22.4 L20,24.6 L16,21.6 L12,24.6 L9.2,22.4Z" fill="#cc3333"/>
+  <path d="M9.2,10.2 L15,10.2 L15,21.8 L12,24.2 L9.2,22.4Z" fill="#dd5555" opacity="0.3"/>
+  <!-- Top hem -->
+  <rect x="8" y="9" width="16" height="1.4" fill="#daa520" opacity="0.7"/>
+  <!-- Charge: crossed swords -->
+  <line x1="12.4" y1="19.4" x2="19.6" y2="13" stroke="#e8dcc0" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="19.6" y1="19.4" x2="12.4" y2="13" stroke="#e8dcc0" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="11.4" y1="18.6" x2="13.6" y2="20.6" stroke="#daa520" stroke-width="1" stroke-linecap="round"/>
+  <line x1="20.6" y1="18.6" x2="18.4" y2="20.6" stroke="#daa520" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="16" cy="16.2" r="1.2" fill="#ffdd88" opacity="0.6"/>
+  <!-- Cloth fold shading -->
+  <path d="M16,10.4 L16,21.6" stroke="#8a1a1a" stroke-width="0.35" opacity="0.3"/>
+  <path d="M19.5,10.4 L19.5,23" stroke="#8a1a1a" stroke-width="0.3" opacity="0.25"/>
+  <!-- Crossbar finials -->
+  <path d="M3,6 L5,4 L5,8Z" fill="#daa520"/>
+  <path d="M29,6 L27,4 L27,8Z" fill="#daa520"/>
+  <!-- Rally sparks -->
+  <circle cx="4" cy="12" r="0.45" fill="#ffdd44" opacity="0.4"/>
+  <circle cx="28" cy="13" r="0.4" fill="#ffdd44" opacity="0.35"/>
+</svg>

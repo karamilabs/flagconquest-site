@@ -1,0 +1,63 @@
+Pixel combat SFX, palette e (card #920).
+
+Every file in this folder is derived from Kenney asset packs released under
+Creative Commons Zero (CC0 1.0): http://creativecommons.org/publicdomain/zero/1.0/
+Processing: trim, pitch, layer, fade, 100 Hz high-pass, low-pass, loudness-normalise.
+block-*.ogg and cast-*.ogg are palette d's files (which are palette a's), unchanged.
+
+Source: Impact Sounds by Kenney (https://kenney.nl/assets/impact-sounds)
+Files used: impactPunch_medium, impactPunch_heavy, impactSoft_medium, impactPlate_light, impactBell_heavy
+
+--- the pack's License.txt ---
+
+	
+
+	Impact Sounds (1.0)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 19-12-2019
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	This content is free to use in personal, educational and commercial projects.
+
+	Support us by crediting Kenney or www.kenney.nl (this is not mandatory)
+
+			------------------------------
+
+	Donate:   http://support.kenney.nl
+	Request:  http://request.kenney.nl
+	Patreon:  http://patreon.com/kenney/
+
+	Follow on Twitter for updates:
+	http://twitter.com/KenneyNL
+
+Source: RPG Audio by Kenney (https://kenney.nl/assets/rpg-audio)
+Files used: bookPlace1, bookPlace3
+
+--- the pack's License.txt ---
+
+	
+
+	RPG Audio
+
+	by  Kenney Vleugels (Kenney.nl)
+
+			------------------------------
+
+	License (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	You may use these assets in personal and commercial projects.
+	Credit (Kenney or www.kenney.nl) would be nice but is not mandatory.
+
+			------------------------------
+
+	Donate:   http://support.kenney.nl
+	Request:  http://request.kenney.nl
+
+	Follow on Twitter for updates:
+	@KenneyNL

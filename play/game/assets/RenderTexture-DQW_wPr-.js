@@ -1,0 +1,1 @@
+import{T as a,a as c}from"./index-CcmNvST-.js";class t extends a{static create(e){const{dynamic:r,...s}=e;return new t({source:new c(s),dynamic:r??!1})}resize(e,r,s){return this.source.resize(e,r,s),this}}export{t as R};

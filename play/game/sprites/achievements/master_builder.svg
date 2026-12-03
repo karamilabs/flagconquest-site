@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Ground shadow the site stands in -->
+  <ellipse cx="16" cy="28.5" rx="12" ry="2" fill="#1a1a20" opacity="0.45"/>
+  <!-- Stepped stone plinth -->
+  <rect x="4" y="25" width="24" height="3.5" rx="0.4" fill="#54545c" stroke="#36363c" stroke-width="0.5"/>
+  <rect x="4" y="25" width="24" height="0.9" fill="#84848c" opacity="0.7"/>
+  <!-- Masonry hall body -->
+  <rect x="6.5" y="15" width="14" height="10" fill="#6a6a70" stroke="#45454c" stroke-width="0.5"/>
+  <rect x="6.5" y="15" width="3.2" height="10" fill="#84848c" opacity="0.55"/>
+  <!-- Course lines -->
+  <path d="M6.5,19 L20.5,19 M6.5,22 L20.5,22" stroke="#45454c" stroke-width="0.4" opacity="0.8"/>
+  <!-- Slate gable, eaves overhanging -->
+  <path d="M4.8,15 L13.5,9.5 L22.2,15 Z" fill="#54545c" stroke="#36363c" stroke-width="0.5"/>
+  <path d="M4.8,15 L13.5,9.5 L10.6,15 Z" fill="#6a6a72" opacity="0.7"/>
+  <rect x="4.4" y="14.6" width="18.2" height="1" fill="#36363c"/>
+  <!-- Iron-strapped door -->
+  <rect x="10.4" y="18.5" width="4.4" height="6.5" fill="#1a1208"/>
+  <path d="M10.4,20.4 L14.8,20.4 M10.4,23 L14.8,23" stroke="#63636c" stroke-width="0.6"/>
+  <!-- Lit window: the hall has people in it -->
+  <rect x="16.4" y="17" width="3.2" height="3" fill="#241f1a"/>
+  <rect x="16.9" y="17.5" width="2.2" height="2" fill="#ffbb55" opacity="0.85"/>
+  <path d="M18,17 L18,20" stroke="#241f1a" stroke-width="0.4"/>
+  <!-- Scaffold pole and boom: it is still being RAISED -->
+  <rect x="23.4" y="8" width="1.4" height="17" fill="#4a4a52" stroke="#2c2c33" stroke-width="0.3"/>
+  <path d="M24.1,9 L18.6,9" stroke="#63636c" stroke-width="1"/>
+  <path d="M24.1,9 L22.4,12.4" stroke="#63636c" stroke-width="0.5"/>
+  <!-- Hoist line with a dressed block on the hook -->
+  <path d="M19,9 L19,12.4" stroke="#8a8a94" stroke-width="0.4"/>
+  <rect x="17.4" y="12.4" width="3.2" height="2.2" fill="#6a6a70" stroke="#45454c" stroke-width="0.4"/>
+  <rect x="17.4" y="12.4" width="3.2" height="0.7" fill="#84848c" opacity="0.7"/>
+  <!-- Muster cloth on the pole -->
+  <path d="M23.4,10.6 L20,11.4 L23.4,12.6 Z" fill="#8a3a3a"/>
+  <!-- Mason's mark, cut into the plinth -->
+  <path d="M7.4,26.4 L9.4,26.4 M8.4,26.4 L8.4,27.6" stroke="#8fb0ff" stroke-width="0.5" opacity="0.7"/>
+</svg>

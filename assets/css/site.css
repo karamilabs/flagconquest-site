@@ -160,3 +160,26 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   .btn:active { transform: none; }
 }
+
+/* click-to-play block */
+.play-box { position: relative; max-width: var(--max); aspect-ratio: 16 / 9; background: #000; border: 2px solid var(--line); overflow: hidden; }
+.play-poster { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.play-go { position: absolute; left: 50%; bottom: 8%; transform: translateX(-50%); white-space: nowrap; }
+.play-go:active { transform: translateX(-50%) translateY(2px); }
+.play-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; max-width: none; }
+.play-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 0; }
+.winter-only { display: none; margin: 0 0 10px; color: var(--gold); }
+html.winter .winter-only { display: block; }
+.wl-fixed { display: none; }
+@media (min-width: 1000px) { .wl-fixed { display: inline-block; position: fixed; right: 16px; bottom: 16px; z-index: 6; padding: 10px 14px; font-size: .95rem; } }
+.snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+/* legal pages (text is the game's own, word for word) */
+.legal { max-width: 760px; padding-top: 24px; }
+.legal h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+.legal h2 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; color: var(--gold); }
+.legal .updated { color: var(--muted); font-size: .85rem; margin-bottom: 1.5rem; }
+.legal table { border-collapse: collapse; width: 100%; margin: 0 0 .9rem; font-size: .95rem; display: block; overflow-x: auto; }
+.legal th, .legal td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+.legal ol, .legal ul { padding-left: 1.3rem; }
+.legal footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+[hidden] { display: none !important; }

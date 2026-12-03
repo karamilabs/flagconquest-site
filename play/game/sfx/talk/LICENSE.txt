@@ -1,0 +1,75 @@
+The hooded figure's talk blip (card #1252): blip-1.ogg (G3), blip-2.ogg (B3), blip-3.ogg (D4).
+
+All three are cut from one file already in the game, public/sfx/pixel/b/hitHeavy-1.ogg
+(pixel palette b's heavy hit), which is derived from Kenney asset packs released under
+Creative Commons Zero (CC0 1.0): http://creativecommons.org/publicdomain/zero/1.0/
+No new download. Made by tools/audio/talk-blip.mjs: a 70 ms cut past the transient,
+pitched to G3, B3 and D4, 4 ms fade in, 30 ms fade out, 100 Hz high-pass, 1.8 kHz
+low-pass, RMS-normalised to -20 dBFS, Ogg Vorbis mono.
+
+The source's own provenance (public/sfx/pixel/b/LICENSE.txt) follows.
+
+--- public/sfx/pixel/b/LICENSE.txt ---
+
+Pixel combat SFX, palette b (card #901).
+
+Every file in this folder is derived from Kenney asset packs released under
+Creative Commons Zero (CC0 1.0): http://creativecommons.org/publicdomain/zero/1.0/
+Processing: trim, pitch, layer, fade, 100 Hz high-pass, low-pass, loudness-normalise.
+
+Source: Impact Sounds by Kenney (https://kenney.nl/assets/impact-sounds)
+Files used: impactGeneric_light, impactSoft_medium, impactSoft_heavy
+
+--- the pack's License.txt ---
+
+
+	Impact Sounds (1.0)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 19-12-2019
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	This content is free to use in personal, educational and commercial projects.
+
+	Support us by crediting Kenney or www.kenney.nl (this is not mandatory)
+
+			------------------------------
+
+	Donate:   http://support.kenney.nl
+	Request:  http://request.kenney.nl
+	Patreon:  http://patreon.com/kenney/
+
+	Follow on Twitter for updates:
+	http://twitter.com/KenneyNL
+
+Source: Interface Sounds by Kenney (https://kenney.nl/assets/interface-sounds)
+Files used: pluck_001, glass_005, glass_006
+
+--- the pack's License.txt ---
+
+
+	Interface Sounds (1.0)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 11-02-2020
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	This content is free to use in personal, educational and commercial projects.
+
+	Support us by crediting Kenney or www.kenney.nl (this is not mandatory)
+
+			------------------------------
+
+	Donate:   http://support.kenney.nl
+	Patreon:  http://patreon.com/kenney/
+
+	Follow on Twitter for updates:
+	http://twitter.com/KenneyNL

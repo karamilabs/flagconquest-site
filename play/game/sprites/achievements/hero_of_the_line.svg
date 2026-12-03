@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Honour glow -->
+  <circle cx="16" cy="15" r="13" fill="#c9a020" opacity="0.07"/>
+  <!-- Laurel, left -->
+  <path d="M5,24 Q1.6,17 4.4,9" fill="none" stroke="#3d7a4d" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M4.4,9 Q2.4,8.4 2,10.6 Q3.6,11.4 4.8,10.4Z" fill="#4d8f5d"/>
+  <path d="M3.4,13 Q1.4,12.8 1.2,15 Q2.8,15.6 4,14.4Z" fill="#4d8f5d"/>
+  <path d="M3.4,17.4 Q1.6,17.6 1.8,19.8 Q3.4,20 4.4,18.8Z" fill="#42804f"/>
+  <path d="M4.4,21.6 Q2.8,22.2 3.4,24.2 Q5,24 5.6,22.8Z" fill="#42804f"/>
+  <!-- Laurel, right -->
+  <path d="M27,24 Q30.4,17 27.6,9" fill="none" stroke="#3d7a4d" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M27.6,9 Q29.6,8.4 30,10.6 Q28.4,11.4 27.2,10.4Z" fill="#4d8f5d"/>
+  <path d="M28.6,13 Q30.6,12.8 30.8,15 Q29.2,15.6 28,14.4Z" fill="#4d8f5d"/>
+  <path d="M28.6,17.4 Q30.4,17.6 30.2,19.8 Q28.6,20 27.6,18.8Z" fill="#42804f"/>
+  <path d="M27.6,21.6 Q29.2,22.2 28.6,24.2 Q27,24 26.4,22.8Z" fill="#42804f"/>
+  <!-- Helmet dome -->
+  <path d="M8,19 Q8,8 16,6 Q24,8 24,19 L24,22 Q24,24 22,24 L10,24 Q8,24 8,22Z" fill="#6a6a6a"/>
+  <path d="M9,19 Q9,9 16,7 Q23,9 23,19 L23,21.4 Q23,23 21.4,23 L10.6,23 Q9,23 9,21.4Z" fill="#8a8a8a"/>
+  <!-- Dome highlight -->
+  <path d="M11.6,12 Q13,8.4 16,7 Q14.2,9 13,12 Q11.8,15 11.8,18" fill="#a8a8a8" opacity="0.4"/>
+  <!-- Crest ridge -->
+  <path d="M16,5 L16,24" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M16,5.6 L16,23" fill="none" stroke="#9a9a9a" stroke-width="0.6" opacity="0.5"/>
+  <!-- Eye slits -->
+  <rect x="10.6" y="17.4" width="4.4" height="1.9" rx="0.5" fill="#1a1a1a"/>
+  <rect x="17" y="17.4" width="4.4" height="1.9" rx="0.5" fill="#1a1a1a"/>
+  <!-- Brow -->
+  <path d="M9,16.4 L23,16.4" fill="none" stroke="#555" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- Nose guard -->
+  <path d="M15.2,16.6 L15.2,24 L16.8,24 L16.8,16.6Z" fill="#5a5a5a"/>
+  <!-- Plume -->
+  <path d="M16,5 Q13,1.6 10.4,3.2" fill="none" stroke="#8B2020" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16,5 Q19,1.6 21.6,3.2" fill="none" stroke="#8B2020" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16,5 Q14,2.4 11.6,3" fill="none" stroke="#a83030" stroke-width="0.7" opacity="0.5" stroke-linecap="round"/>
+  <!-- Medal of the line -->
+  <circle cx="16" cy="26.4" r="3.2" fill="#8B6914"/>
+  <circle cx="16" cy="26.4" r="2.4" fill="#daa520"/>
+  <path d="M16,24.4 L16.8,25.9 L18.4,26.1 L17.2,27.2 L17.5,28.8 L16,28 L14.5,28.8 L14.8,27.2 L13.6,26.1 L15.2,25.9Z" fill="#f0cc55"/>
+  <circle cx="15.2" cy="25.4" r="0.5" fill="#ffffff" opacity="0.3"/>
+  <!-- Rivets -->
+  <circle cx="10" cy="16.4" r="0.7" fill="#c0b080" opacity="0.8"/>
+  <circle cx="22" cy="16.4" r="0.7" fill="#c0b080" opacity="0.8"/>
+</svg>

@@ -17,15 +17,15 @@
   <meta property="og:title" content="Flag Conquest: a pixel auto-battler with a free browser demo">
   <meta property="og:description" content="Your army fights on its own while you walk the hero, fire skills and choose when to push or hold. Every zone ends in a boss.">
   <meta property="og:url" content="https://karamilabs.com/">
-  <meta property="og:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
+  <meta property="og:image" content="https://karamilabs.com/assets/img/og-winter-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
+  <meta property="og:image:alt" content="The Flag Conquest title screen with soldiers in red winter caps and candy-striped flag poles">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Flag Conquest: a pixel auto-battler with a free browser demo">
   <meta name="twitter:description" content="Your army fights on its own while you walk the hero, fire skills and choose when to push or hold. Every zone ends in a boss.">
-  <meta name="twitter:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
-  <meta name="twitter:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
+  <meta name="twitter:image" content="https://karamilabs.com/assets/img/og-winter-1200x630.png">
+  <meta name="twitter:image:alt" content="The Flag Conquest title screen with soldiers in red winter caps and candy-striped flag poles">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,6 +48,7 @@
     "inLanguage": "en",
     "author": { "@type": "Organization", "name": "Karami Labs" },
     "publisher": { "@type": "Organization", "name": "Karami Labs" },
+    "potentialAction": { "@type": "PlayGameAction", "target": "https://karamilabs.com/play/" },
     "sameAs": [
       "https://store.steampowered.com/app/4922890/Flag_Conquest/",
       "https://karamilabs.itch.io/flagconquest",
@@ -112,7 +113,7 @@
       <ul>
         <li><a href="./presskit/">Press kit</a></li>
         <li><a href="./devlog/">Dev diary</a></li>
-        <li><a href="https://karamilabs.itch.io/flagconquest">Free demo</a></li>
+        <li><a href="./play/">Free demo</a></li>
       </ul>
     </nav>
   </header>
@@ -125,10 +126,23 @@
         <h1 id="title">A pixel idle auto-battler about taking back a fallen kingdom, one flag at a time</h1>
         <p class="lede">Your army marches and fights on its own while you walk the hero, fire skills and choose when to push or hold. Each zone ends in a boss, and when the hero falls you wake at home, spend what you kept, and go again.</p>
         <p class="cta-row">
-          <a class="btn btn-big" href="https://karamilabs.itch.io/flagconquest">Play the free demo in your browser</a>
+          <a class="btn btn-big" href="#play">Play the free demo in your browser</a>
         </p>
         <p class="cta-sub">Four zones across the forest and the caverns, with a boss in each. Also on Steam as a free demo.</p>
       </div>
+    </section>
+
+    <section class="wrap block" id="play" aria-label="Play the demo">
+      <p class="winter-only">Winter came to the demo.</p>
+      <div class="play-box" id="playbox">
+        <img id="playposter" class="play-poster" width="960" height="540" alt="The Mage's chain lightning crossing the army as it fights the Wild Huntsman under stone arches in the forest" data-plain="./assets/shots/wild-huntsman-mage-chain-960.webp" data-winter="./assets/winter/title-960.webp" data-alt-winter="The Flag Conquest title screen with soldiers in red winter caps and candy-striped flag poles">
+        <noscript><img class="play-poster" src="./assets/shots/wild-huntsman-mage-chain-960.webp" width="960" height="540" alt="The Mage's chain lightning crossing the army as it fights the Wild Huntsman under stone arches in the forest"></noscript>
+        <a class="btn btn-big play-go" id="playbtn" href="./play/">Play the demo here</a>
+      </div>
+      <p class="play-row">
+        <a class="btn btn-ghost" href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Wishlist on Steam</a>
+        <button class="btn btn-ghost" id="fsbtn" type="button" hidden>Full screen</button>
+      </p>
     </section>
 
     <section class="wrap block" aria-labelledby="steam">
@@ -197,6 +211,8 @@
         <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
         <li><a href="./presskit/">Press kit</a></li>
         <li><a href="./devlog/">Dev diary</a></li>
+        <li><a href="./privacy/">Privacy</a></li>
+        <li><a href="./account-deletion/">Account deletion</a></li>
       </ul>
       <ul class="foot-links">
         <li><a href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
@@ -209,6 +225,7 @@
     </div>
   </footer>
 
+  <a class="btn btn-ghost wl-fixed" href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Wishlist on Steam</a>
   <script src="./assets/js/site.js" defer></script>
 </body>
 </html>

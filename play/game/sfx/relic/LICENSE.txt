@@ -1,0 +1,19 @@
+The Relic Hall casting sounds (card #2100). Made by tools/audio/relic-casting.mjs.
+
+Source: Sonniss #GameAudioGDC Bundle 2026, parts 2, 3 and 5 (https://sonniss.com/gameaudiogdc).
+Licence: royalty-free, commercial use permitted, no attribution required
+('License - GDC Game Audio.pdf' beside the archives). The archives are not committed.
+Processing: cut, pitch onto C major pentatonic (catches), layer (mythic), 100 Hz high-pass,
+low-pass, fades, RMS-normalised to -20 dBFS, Ogg Vorbis mono. Nothing is synthesised.
+
+Files, archive : member, and the cut:
+seat-1.ogg  GDC2026-part2.zip : Epic Stock Media - HD Lock And Mechanism Sound Design Kit/MECHLtch_Click Deep Mechanism Latch Button Nearfield Thunk 02_ESM_HDLM.wav  cut 0s +0.3s
+start-1.ogg  GDC2026-part2.zip : CB_Sounddesign - Applicable Sounds - Organic UI and Building Games SFX/GAMEMisc_Magic Creation 23_CB Sounddesign_APPlicable Sounds.wav  cut 0.1s +1s
+charge-1.ogg  GDC2026-part2.zip : Alexander Kopeikin - Emotion and Magic/magic, energy flow, astral travel-015.wav  cut 0.5s +1.2s
+rare-1.ogg  GDC2026-part2.zip : Cinematic Sound Design - Interface & Infographics/Interface Accept Glassy Snap.wav  cut 0s +0.4s, -0.75 st from A#5
+epic-1.ogg  GDC2026-part2.zip : Cinematic Sound Design - User Interface/Interface Plucks Happy.wav  cut 0s +0.7s, -0.04 st from A5
+legendary-1.ogg  GDC2026-part2.zip : Cinematic Sound Design - User Interface/Button Arp Twinkle.wav  cut 0s +1.1s, -0.75 st from A#4
+mythic-1.ogg  GDC2026-part2.zip : Cinematic Sound Design - User Interface/Button Arp Twinkle.wav  cut 0s +1.1s, -0.75 st from A#4
+mythic-1.ogg  GDC2026-part3.zip : Ivo Vicic - Church Bells/04 Church Bells, Near Distance, In Church Tower-3 Different Bell 02.wav  cut 1.55s +1.25s, -1.02 st from A#2, -3 dB
+fail-1.ogg  GDC2026-part2.zip : Cinematic Sound Design - UI Interaction Elements/Deny Muted.wav  cut 0s +0.55s
+settle-1.ogg  GDC2026-part5.zip : The Noisery - Moaning Metal/DSGNImpt_Metal Hit Thud Thump Low Ring Geofon 1_The Noisery_Moaning Metal.wav  cut 0s +1.1s

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flag Conquest — Delete Your Account</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; padding: 2rem 1rem; background: #0e0e12; color: #c8c8d0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif; line-height: 1.6;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { color: #f0c050; font-size: 1.6rem; margin: 0 0 0.25rem; }
+    h2 { color: #f0c050; font-size: 1.05rem; margin: 1.6rem 0 0.4rem; }
+    .updated { color: #777; font-size: 0.8rem; margin-bottom: 1.5rem; }
+    p { margin: 0 0 0.7rem; }
+    ol, ul { margin: 0 0 0.7rem; padding-left: 1.3rem; }
+    li { margin-bottom: 0.3rem; }
+    table { border-collapse: collapse; width: 100%; margin: 0 0 0.9rem; font-size: 0.95rem; }
+    th, td { border: 1px solid #2a2a33; padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+    th { color: #f0c050; font-weight: 600; }
+    a { color: #6db3ff; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a33; color: #666; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Flag Conquest — Delete Your Account</h1>
+    <p class="updated">Last updated: December 1, 2026</p>
+
+    <p>Flag Conquest is made by Karami Labs. This page explains what an account is in the game, how to delete one, and exactly what deletion removes. You do not need the app or a login to read it or to make a request.</p>
+
+    <h2>What an account is here</h2>
+    <p>Signing in is optional, with Google or with an email address and a password. It is offered in the full browser and Steam versions and supported Android versions of the game. Sign in to the same account to use the same Firebase cloud save on these platforms. The demo stays guest-only and uses PIN cloud saves to transfer progress to the full game.</p>
+    <p>On Android, Google sign-in opens the native Google account chooser. The game does not ask you to enter your Google password in its embedded browser. On Steam, Google sign-in opens your system browser and returns the sign-in result to the game through a temporary connection on your own computer.</p>
+    <p>The game is fully playable without an account. If you choose to sign in, Firebase Authentication stores your email address and account ID, plus the display name and profile photo URL supplied by Google if you use Google sign-in. Your Google display name may be your real name. The game uses your account ID to identify your cloud save, which also contains the player name you chose in the game. We never store your password: sign-in is handled entirely by Firebase Authentication, a Google service.</p>
+
+    <h2>Deleting your account from inside the game</h2>
+    <ol>
+      <li>Open Flag Conquest and go to the void hub, the screen between runs.</li>
+      <li>Open SETTINGS, then the ACCOUNT tab.</li>
+      <li>Scroll to DANGER ZONE and choose DELETE ACCOUNT.</li>
+      <li>Confirm your identity. Before anything is deleted, the game asks you to prove the account is yours: if you signed in with Google, that is one more pass through the Google chooser, and if you signed in with an email address, it is your password. Nothing has been removed at that point, so backing out here costs you nothing.</li>
+      <li>Confirm the deletion.</li>
+    </ol>
+    <p>The deletion happens immediately, in that order: your cloud save is removed first, then the account itself, then the progress saved on this device. It cannot be undone, and the game will restart to a fresh start once it is done.</p>
+
+    <h2>DELETE ACCOUNT, RESET SAVE and SIGN OUT</h2>
+    <p>Three controls sit near each other in Settings, and they answer three different requests. Only one of them ends your account.</p>
+    <table>
+      <tr><th>Control</th><th>Your account and cloud save</th><th>This device</th></tr>
+      <tr><td>DELETE ACCOUNT</td><td>Both deleted, permanently</td><td>Progress removed</td></tr>
+      <tr><td>RESET SAVE</td><td>Untouched</td><td>Returned to a first launch state, settings included</td></tr>
+      <tr><td>SIGN OUT</td><td>Kept: your progress is saved to your account first</td><td>Progress removed, and it comes back when you sign in again. If it cannot be saved to your account at that moment, the game refuses to sign out rather than removing anything.</td></tr>
+    </table>
+
+    <h2>Deleting your account without the game</h2>
+    <p>If you cannot open the game, email the developer at <a href="mailto:playkaramilabs@gmail.com">playkaramilabs@gmail.com</a> from the address you signed in with, and ask for the account to be deleted. Please write "Delete my Flag Conquest account" in the subject so it is not missed. We will confirm by reply when it is done.</p>
+    <p>Use the same address to ask for your daily leaderboard entries or an arena defence to be removed. Both are explained in the table under <a href="#what-is-deleted">What is deleted</a> below.</p>
+
+    <h2 id="what-is-deleted">What is deleted</h2>
+    <table>
+      <tr><th>Data</th><th>Deleted?</th><th>Notes</th></tr>
+      <tr><td>Your cloud save (progress stored under your account)</td><td>Yes</td><td>Removed first, before the account itself.</td></tr>
+      <tr><td>Your account: email address, account ID, and any Google display name and profile photo URL</td><td>Yes</td><td>The sign-in record is deleted outright, including the Google profile fields it stores.</td></tr>
+      <tr><td>The player name stored with your cloud save</td><td>Yes</td><td>It lives in the cloud save document and goes with it.</td></tr>
+      <tr><td>The save on your own device</td><td>Yes</td><td>Removed last, after the account is gone. If it cannot be cleared, for example because your browser is blocking storage, the game tells you so and points you at RESET SAVE rather than claiming the device is clean.</td></tr>
+      <tr><td>Cloud saves you made with a PIN</td><td>No</td><td>PIN uploads are anonymous by construction and are not linked to any account, so there is nothing to match them to. A PIN code works once: redeeming it removes that upload from our servers.</td></tr>
+      <tr><td>Daily leaderboard entries</td><td>No, not automatically</td><td>Only if you opted in: one entry per day you posted, under a code made from your account ID and that day&rsquo;s date, with the player name you chose. Email us and we will remove them.</td></tr>
+      <tr><td>Arena defences</td><td>No, not automatically</td><td>Filed under a random ID stored on your device, not under your account. Email us and we will remove one.</td></tr>
+      <tr><td>Anonymous run summaries</td><td>No</td><td>Never linked to an account or to you: they carry a random per-install ID and nothing else. You can turn them off in Settings at any time.</td></tr>
+    </table>
+
+    <h2>How long anything is kept</h2>
+    <p>Cloud save documents are deleted immediately when you delete the account, and we keep no backup of them afterwards. Nothing beyond our database provider's own operational retention holds a copy.</p>
+    <p>PIN uploads are kept on a different clock, because they are not attached to any account. One is deleted the moment its PIN is redeemed. An upload nobody redeems currently stays until it is redeemed or until we remove it, and we will remove one on request: email the developer with the PIN.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this page, or about the data behind it? Contact the developer at <a href="mailto:playkaramilabs@gmail.com">playkaramilabs@gmail.com</a>. Our full privacy policy is <a href="privacy-policy.html">here</a>.</p>
+
+    <footer>Flag Conquest &middot; Account Deletion</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete Your Flag Conquest Account | Flag Conquest</title>
+  <meta name="description" content="How to delete your Flag Conquest account and the data that goes with it, from the game or by email.">
+  <link rel="canonical" href="https://karamilabs.com/account-deletion/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f0e14">
+  <link rel="icon" type="image/png" href="../assets/img/icon-512.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-512.png">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flag Conquest">
+  <meta property="og:title" content="Delete Your Flag Conquest Account">
+  <meta property="og:url" content="https://karamilabs.com/account-deletion/">
+  <meta property="og:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="../"><img class="px" src="../assets/img/icon-64.png" width="32" height="32" alt="">Flag Conquest</a>
+      <ul>
+        <li><a href="../presskit/">Press kit</a></li>
+        <li><a href="../devlog/">Dev diary</a></li>
+        <li><a href="../play/">Free demo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap page legal">
+
+    <h1>Flag Conquest — Delete Your Account</h1>
+    <p class="updated">Last updated: December 1, 2026</p>
+
+    <p>Flag Conquest is made by Karami Labs. This page explains what an account is in the game, how to delete one, and exactly what deletion removes. You do not need the app or a login to read it or to make a request.</p>
+
+    <h2>What an account is here</h2>
+    <p>Signing in is optional, with Google or with an email address and a password. It is offered in the full browser and Steam versions and supported Android versions of the game. Sign in to the same account to use the same Firebase cloud save on these platforms. The demo stays guest-only and uses PIN cloud saves to transfer progress to the full game.</p>
+    <p>On Android, Google sign-in opens the native Google account chooser. The game does not ask you to enter your Google password in its embedded browser. On Steam, Google sign-in opens your system browser and returns the sign-in result to the game through a temporary connection on your own computer.</p>
+    <p>The game is fully playable without an account. If you choose to sign in, Firebase Authentication stores your email address and account ID, plus the display name and profile photo URL supplied by Google if you use Google sign-in. Your Google display name may be your real name. The game uses your account ID to identify your cloud save, which also contains the player name you chose in the game. We never store your password: sign-in is handled entirely by Firebase Authentication, a Google service.</p>
+
+    <h2>Deleting your account from inside the game</h2>
+    <ol>
+      <li>Open Flag Conquest and go to the void hub, the screen between runs.</li>
+      <li>Open SETTINGS, then the ACCOUNT tab.</li>
+      <li>Scroll to DANGER ZONE and choose DELETE ACCOUNT.</li>
+      <li>Confirm your identity. Before anything is deleted, the game asks you to prove the account is yours: if you signed in with Google, that is one more pass through the Google chooser, and if you signed in with an email address, it is your password. Nothing has been removed at that point, so backing out here costs you nothing.</li>
+      <li>Confirm the deletion.</li>
+    </ol>
+    <p>The deletion happens immediately, in that order: your cloud save is removed first, then the account itself, then the progress saved on this device. It cannot be undone, and the game will restart to a fresh start once it is done.</p>
+
+    <h2>DELETE ACCOUNT, RESET SAVE and SIGN OUT</h2>
+    <p>Three controls sit near each other in Settings, and they answer three different requests. Only one of them ends your account.</p>
+    <table>
+      <tr><th>Control</th><th>Your account and cloud save</th><th>This device</th></tr>
+      <tr><td>DELETE ACCOUNT</td><td>Both deleted, permanently</td><td>Progress removed</td></tr>
+      <tr><td>RESET SAVE</td><td>Untouched</td><td>Returned to a first launch state, settings included</td></tr>
+      <tr><td>SIGN OUT</td><td>Kept: your progress is saved to your account first</td><td>Progress removed, and it comes back when you sign in again. If it cannot be saved to your account at that moment, the game refuses to sign out rather than removing anything.</td></tr>
+    </table>
+
+    <h2>Deleting your account without the game</h2>
+    <p>If you cannot open the game, email the developer at <a href="mailto:playkaramilabs@gmail.com">playkaramilabs@gmail.com</a> from the address you signed in with, and ask for the account to be deleted. Please write "Delete my Flag Conquest account" in the subject so it is not missed. We will confirm by reply when it is done.</p>
+    <p>Use the same address to ask for your daily leaderboard entries or an arena defence to be removed. Both are explained in the table under <a href="#what-is-deleted">What is deleted</a> below.</p>
+
+    <h2 id="what-is-deleted">What is deleted</h2>
+    <table>
+      <tr><th>Data</th><th>Deleted?</th><th>Notes</th></tr>
+      <tr><td>Your cloud save (progress stored under your account)</td><td>Yes</td><td>Removed first, before the account itself.</td></tr>
+      <tr><td>Your account: email address, account ID, and any Google display name and profile photo URL</td><td>Yes</td><td>The sign-in record is deleted outright, including the Google profile fields it stores.</td></tr>
+      <tr><td>The player name stored with your cloud save</td><td>Yes</td><td>It lives in the cloud save document and goes with it.</td></tr>
+      <tr><td>The save on your own device</td><td>Yes</td><td>Removed last, after the account is gone. If it cannot be cleared, for example because your browser is blocking storage, the game tells you so and points you at RESET SAVE rather than claiming the device is clean.</td></tr>
+      <tr><td>Cloud saves you made with a PIN</td><td>No</td><td>PIN uploads are anonymous by construction and are not linked to any account, so there is nothing to match them to. A PIN code works once: redeeming it removes that upload from our servers.</td></tr>
+      <tr><td>Daily leaderboard entries</td><td>No, not automatically</td><td>Only if you opted in: one entry per day you posted, under a code made from your account ID and that day&rsquo;s date, with the player name you chose. Email us and we will remove them.</td></tr>
+      <tr><td>Arena defences</td><td>No, not automatically</td><td>Filed under a random ID stored on your device, not under your account. Email us and we will remove one.</td></tr>
+      <tr><td>Anonymous run summaries</td><td>No</td><td>Never linked to an account or to you: they carry a random per-install ID and nothing else. You can turn them off in Settings at any time.</td></tr>
+    </table>
+
+    <h2>How long anything is kept</h2>
+    <p>Cloud save documents are deleted immediately when you delete the account, and we keep no backup of them afterwards. Nothing beyond our database provider's own operational retention holds a copy.</p>
+    <p>PIN uploads are kept on a different clock, because they are not attached to any account. One is deleted the moment its PIN is redeemed. An upload nobody redeems currently stays until it is redeemed or until we remove it, and we will remove one on request: email the developer with the PIN.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this page, or about the data behind it? Contact the developer at <a href="mailto:playkaramilabs@gmail.com">playkaramilabs@gmail.com</a>. Our full privacy policy is <a href="../privacy/">here</a>.</p>
+
+    <footer>Flag Conquest &middot; Account Deletion</footer>
+  
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <ul class="foot-links">
+        <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Steam</a></li>
+        <li><a href="https://karamilabs.itch.io/flagconquest">Browser demo on itch.io</a></li>
+        <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
+        <li><a href="../presskit/">Press kit</a></li>
+        <li><a href="../devlog/">Dev diary</a></li>
+        <li><a href="../privacy/">Privacy</a></li>
+        <li><a href="../account-deletion/">Account deletion</a></li>
+      </ul>
+      <ul class="foot-links">
+        <li><a href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
+        <li><a href="https://www.tiktok.com/@karamilabs">TikTok</a></li>
+        <li><a href="https://bsky.app/profile/karamilabs.com">Bluesky</a></li>
+        <li><a href="https://x.com/FlagConquest">X</a></li>
+        <li><a href="https://www.instagram.com/playkaramilabs/">Instagram</a></li>
+      </ul>
+      <p>Flag Conquest is made by Karami Labs, one developer. This site uses no cookies and no tracking of its own. The Steam box on the home page is loaded from Steam.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

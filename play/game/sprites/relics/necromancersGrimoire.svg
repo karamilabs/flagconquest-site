@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Ancient rarity aura -->
+  <circle cx="16" cy="16" r="13" fill="#a860e0" opacity="0.05"/>
+  <!-- Necrotic glow -->
+  <ellipse cx="16" cy="17" rx="12" ry="12" fill="#44cc66" opacity="0.08"/>
+  <!-- Tome cover -->
+  <path d="M4,5 L26,5 Q28,5 28,7 L28,25 Q28,27 26,27 L4,27Z" fill="#241a2c"/>
+  <rect x="5.6" y="6.4" width="20.8" height="19.2" rx="1.4" fill="#4a3656"/>
+  <rect x="6.8" y="7.6" width="18.4" height="16.8" rx="1.2" fill="#5c4268" opacity="0.6"/>
+  <!-- Spine -->
+  <rect x="4" y="5" width="3.4" height="22" rx="1.4" fill="#1a1222"/>
+  <path d="M5.7,8 L5.7,24" stroke="#6a5078" stroke-width="0.5" opacity="0.5"/>
+  <!-- Skull, filling the cover -->
+  <path d="M8.4,15 Q8.4,7.6 16,7.6 Q23.6,7.6 23.6,15 L23.6,19.4 Q23.6,22.4 20.6,22.4 L11.4,22.4 Q8.4,22.4 8.4,19.4Z" fill="#cfc7ae"/>
+  <path d="M10,11.4 Q16,8.4 22,11.4" fill="none" stroke="#e6dec4" stroke-width="0.9" opacity="0.45"/>
+  <path d="M9,15 Q9,9.6 13,8.6" fill="none" stroke="#a09880" stroke-width="0.7" opacity="0.4"/>
+  <!-- Brow ridge -->
+  <path d="M9,14.6 Q12.4,12.4 16,13.4 Q19.6,12.4 23,14.6" fill="none" stroke="#9a9280" stroke-width="0.9"/>
+  <!-- Eye sockets, green necromantic fire -->
+  <ellipse cx="12.8" cy="16.4" rx="2.6" ry="2.8" fill="#0e1a0c"/>
+  <ellipse cx="19.2" cy="16.4" rx="2.6" ry="2.8" fill="#0e1a0c"/>
+  <ellipse cx="12.8" cy="16.4" rx="1.5" ry="1.6" fill="#3aab55" opacity="0.85"/>
+  <ellipse cx="19.2" cy="16.4" rx="1.5" ry="1.6" fill="#3aab55" opacity="0.85"/>
+  <ellipse cx="12.8" cy="16.4" rx="0.8" ry="0.9" fill="#7fe895" opacity="0.8"/>
+  <ellipse cx="19.2" cy="16.4" rx="0.8" ry="0.9" fill="#7fe895" opacity="0.8"/>
+  <circle cx="12.4" cy="15.8" r="0.4" fill="#d8ffe0" opacity="0.7"/>
+  <circle cx="18.8" cy="15.8" r="0.4" fill="#d8ffe0" opacity="0.7"/>
+  <!-- Nasal cavity -->
+  <path d="M14.6,19.6 L16,17.6 L17.4,19.6 L16,21Z" fill="#241a12"/>
+  <!-- Teeth -->
+  <path d="M11.4,22.4 L11.4,24.6 M13.9,22.4 L13.9,24.6 M18.1,22.4 L18.1,24.6 M20.6,22.4 L20.6,24.6" stroke="#cfc7ae" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M10.6,22.4 L21.4,22.4" stroke="#9a9280" stroke-width="0.6"/>
+  <path d="M10.6,24.6 L21.4,24.6" stroke="#b0a890" stroke-width="0.5" opacity="0.5"/>
+  <!-- Corner fittings -->
+  <path d="M8.6,6.4 L11.4,6.4 L8.6,9Z" fill="#8B6914" opacity="0.75"/>
+  <path d="M23.4,6.4 L20.6,6.4 L23.4,9Z" fill="#8B6914" opacity="0.6"/>
+  <path d="M8.6,25.6 L11.4,25.6 L8.6,23Z" fill="#8B6914" opacity="0.75"/>
+  <path d="M23.4,25.6 L20.6,25.6 L23.4,23Z" fill="#8B6914" opacity="0.6"/>
+  <!-- Rising spirit motes -->
+  <circle cx="12.6" cy="3.4" r="0.6" fill="#88ee99" opacity="0.5"/>
+  <circle cx="19.4" cy="3.8" r="0.5" fill="#88ee99" opacity="0.36"/>
+  <circle cx="16" cy="2.4" r="0.45" fill="#aaffbb" opacity="0.3"/>
+</svg>

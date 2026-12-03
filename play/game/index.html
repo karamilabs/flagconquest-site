@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+    <meta name="description" content="Flag Conquest is an incremental strategy game with idle, roguelike, and RPG elements. Lead a hero, hire an army, capture flags, and fight through ever-changing zones." />
+    <title>Flag Conquest</title>
+    <style>
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 400; font-display: swap; src: url('./fonts/ChakraPetch-Regular.woff2') format('woff2'); }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 500; font-display: swap; src: url('./fonts/ChakraPetch-Medium.woff2') format('woff2'); }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 600; font-display: swap; src: url('./fonts/ChakraPetch-SemiBold.woff2') format('woff2'); }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/ChakraPetch-Bold.woff2') format('woff2'); }
+      @font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/Cinzel-Bold.woff2') format('woff2'); }
+      :root {
+        /* Safe-area insets (notch / status bar / gesture bar). Resolve to 0 on
+           displays without insets; require viewport-fit=cover (set in the
+           viewport meta above) to read non-zero. Consumed by the mobile HUD
+           chrome (TopBar / BottomBar / side rails / void overlays). */
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --safe-left: env(safe-area-inset-left, 0px);
+        --safe-right: env(safe-area-inset-right, 0px);
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+      html { height: 100%; overflow: hidden; overscroll-behavior: none; }
+      body { height: 100%; overflow: hidden; overscroll-behavior: none; background: #1a1a2e; font-family: 'Chakra Petch', sans-serif; font-weight: 500; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+      #root { height: 100%; }
+      .hide-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+      .hide-scrollbar::-webkit-scrollbar { display: none; }
+      button { transition: filter 0.12s, transform 0.08s; cursor: pointer; }
+      button:not(:disabled):hover { filter: brightness(1.18); }
+      button:not(:disabled):active { filter: brightness(0.85); transform: scale(0.96); }
+      button:disabled { cursor: not-allowed; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CcmNvST-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-fPyjS14l.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

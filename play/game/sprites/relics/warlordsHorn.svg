@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Ancient rarity aura -->
+  <circle cx="16" cy="16" r="13" fill="#a860e0" opacity="0.05"/>
+  <!-- War cry glow -->
+  <ellipse cx="19" cy="16" rx="12" ry="10" fill="#ffaa33" opacity="0.06"/>
+  <!-- Great horn, sweeping and heavy -->
+  <path d="M6,26 Q3,18 7,11 Q12,4 20,5 Q26,6 27,12" fill="none" stroke="#6a4a20" stroke-width="6.6" stroke-linecap="round"/>
+  <path d="M6,26 Q3,18 7,11 Q12,4 20,5 Q26,6 27,12" fill="none" stroke="#c4984a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M6,26 Q3,18 7,11 Q12,4 20,5 Q26,6 27,12" fill="none" stroke="#e0bc72" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <!-- Bell mouth -->
+  <ellipse cx="27.2" cy="13.6" rx="3.8" ry="5" fill="#d4a85a" transform="rotate(16 27.2 13.6)"/>
+  <ellipse cx="27.2" cy="13.6" rx="2.6" ry="3.6" fill="#3a2410" transform="rotate(16 27.2 13.6)"/>
+  <ellipse cx="27.2" cy="13.6" rx="3.8" ry="5" fill="none" stroke="#c9a020" stroke-width="0.8" transform="rotate(16 27.2 13.6)"/>
+  <!-- Mouthpiece -->
+  <circle cx="6" cy="26" r="2.6" fill="#8a6230"/>
+  <circle cx="6" cy="26" r="1.7" fill="#c9a020"/>
+  <circle cx="6" cy="26" r="0.7" fill="#241608"/>
+  <!-- Gold fittings -->
+  <ellipse cx="8.4" cy="16" rx="1.8" ry="3.6" fill="none" stroke="#c9a020" stroke-width="1.2" transform="rotate(-22 8.4 16)"/>
+  <ellipse cx="17.4" cy="5.8" rx="1.6" ry="3.2" fill="none" stroke="#c9a020" stroke-width="1.1" transform="rotate(-82 17.4 5.8)"/>
+  <!-- War paint -->
+  <path d="M11.2,10 Q13,11.6 11,13.4" fill="none" stroke="#8B1A1A" stroke-width="1.4" opacity="0.85" stroke-linecap="round"/>
+  <path d="M6.6,20.4 Q9,19.8 9.4,21.8" fill="none" stroke="#8B1A1A" stroke-width="1.3" opacity="0.8" stroke-linecap="round"/>
+  <!-- Warlord pennant hung from the horn -->
+  <line x1="13.2" y1="7.4" x2="12" y2="14" stroke="#5a3a18" stroke-width="0.7"/>
+  <path d="M12,14 L6.6,15.6 L9.2,18.4 L5.4,20.2 L11.2,19.6Z" fill="#aa2222"/>
+  <path d="M12,14 L8.6,15 L10.2,16.8Z" fill="#dd5555" opacity="0.4"/>
+  <path d="M12,14 L11.2,19.6" stroke="#8a1a1a" stroke-width="0.35" opacity="0.5"/>
+  <!-- Battle cry waves -->
+  <path d="M29.6,8.6 Q31.6,13.6 29.6,18.6" fill="none" stroke="#ffdd66" stroke-width="0.8" opacity="0.45" stroke-linecap="round"/>
+  <path d="M28.6,5.2 Q31.6,7 31,10.4" fill="none" stroke="#ffcc44" stroke-width="0.55" opacity="0.28" stroke-linecap="round"/>
+  <path d="M28.6,22 Q31.6,20.2 31,16.8" fill="none" stroke="#ffcc44" stroke-width="0.55" opacity="0.28" stroke-linecap="round"/>
+  <!-- Shine along the top of the curve -->
+  <path d="M8.4,15 Q10.6,9.4 16,6.6" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.22" stroke-linecap="round"/>
+  <!-- Sparks -->
+  <circle cx="23" cy="25" r="0.5" fill="#ffaa33" opacity="0.4"/>
+  <circle cx="26.4" cy="22.4" r="0.4" fill="#ffcc44" opacity="0.3"/>
+</svg>

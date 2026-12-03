@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Flag Conquest: Free Pixel Auto-Battler Demo in Your Browser</title>
+  <meta name="description" content="Play the free demo of Flag Conquest, a pixel auto-battler by one developer, in your browser. Your army fights on its own while you lead the hero through zones that each end in a boss.">
+  <link rel="canonical" href="https://karamilabs.com/play/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f0e14">
+  <link rel="icon" type="image/png" href="../assets/img/icon-512.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flag Conquest">
+  <meta property="og:title" content="Play Flag Conquest, a pixel auto-battler with a free browser demo">
+  <meta property="og:url" content="https://karamilabs.com/play/">
+  <meta property="og:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
+  <style>
+    html, body { height: 100%; margin: 0; background: #0f0e14; overflow: hidden; }
+    body { display: flex; flex-direction: column; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .playbar { flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; padding: 6px 16px; background: #1a1826; border-bottom: 2px solid #34304a; font-size: .95rem; }
+    .playbar a { color: #f0d77d; text-decoration: none; padding: 4px 0; }
+    .playbar a:hover { text-decoration: underline; }
+    .playgame { flex: 1 1 auto; width: 100%; border: 0; display: block; background: #000; }
+  </style>
+</head>
+<body>
+  <nav class="playbar" aria-label="Play page">
+    <a href="../">Back to the site</a>
+    <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Wishlist on Steam</a>
+  </nav>
+  <iframe class="playgame" src="game/?holiday=early" title="Flag Conquest demo" allow="fullscreen; autoplay; gamepad"></iframe>
+  <noscript><p style="color:#ece8dc;padding:16px">The demo needs JavaScript.</p></noscript>
+</body>
+</html>
