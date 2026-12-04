@@ -10,7 +10,9 @@
   <meta name="theme-color" content="#0f0e14">
   <link rel="icon" type="image/png" href="./assets/img/icon-512.png">
   <link rel="apple-touch-icon" href="./assets/img/icon-512.png">
-  <link rel="preload" as="image" href="./assets/img/logo-640.png">
+  <link rel="preload" as="image" href="./assets/img/logo-640.png" imagesrcset="./assets/img/logo-640.png 1x, ./assets/img/logo-1280.png 2x">
+  <link rel="preload" as="image" href="./assets/img/hero-1920.png" media="(min-width: 701px)">
+  <link rel="preload" as="image" href="./assets/img/hero-768.png" media="(max-width: 700px)">
   <link rel="stylesheet" href="./assets/css/site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Flag Conquest">
@@ -35,8 +37,8 @@
     "description": "A pixel idle auto-battler. Your army marches and fights on its own while you walk the hero, fire skills and choose when to push or hold. Each zone ends in a boss. When the hero falls you wake at home, spend what you kept, and go again.",
     "image": "https://karamilabs.com/assets/img/og-1200x630.png",
     "genre": ["Auto battler", "Idle", "Roguelite", "Strategy"],
-    "gamePlatform": "PC",
-    "applicationCategory": "Game",
+    "gamePlatform": ["PC", "Web browser"],
+    "applicationCategory": "GameApplication",
     "playMode": "SinglePlayer",
     "offers": {
       "@type": "Offer",
@@ -140,7 +142,7 @@
         <a class="btn btn-big play-go" id="playbtn" href="./play/">Play the demo here</a>
       </div>
       <p class="play-row">
-        <a class="btn btn-ghost" href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Wishlist on Steam</a>
+        <a class="btn btn-ghost" href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=home&amp;utm_content=wishlist-under-demo">Wishlist on Steam</a>
         <button class="btn btn-ghost" id="fsbtn" type="button" hidden>Full screen</button>
       </p>
     </section>
@@ -151,7 +153,7 @@
       <div class="steam-widget">
         <iframe src="https://store.steampowered.com/widget/4922890/" title="Flag Conquest on the Steam store" width="646" height="190" loading="lazy"></iframe>
       </div>
-      <p class="noframe">No Steam box above? Open the <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Flag Conquest Steam page</a>.</p>
+      <p class="noframe">No Steam box above? Open the <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=home&amp;utm_content=steam-box-fallback">Flag Conquest Steam page</a>.</p>
     </section>
 
     <section class="wrap block" aria-labelledby="watch">
@@ -194,7 +196,7 @@
       <div>
         <h2 id="price">Price and release</h2>
         <p>Flag Conquest is listed on Steam as coming soon. It is planned for Early Access at $4.99 USD. The demo is free now, in your browser and on Steam.</p>
-        <p><a class="btn" href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Steam page</a></p>
+        <p><a class="btn" href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=home&amp;utm_content=price-steam-page">Steam page</a></p>
       </div>
       <div>
         <h2 id="discord">Talk to the developer</h2>
@@ -206,7 +208,7 @@
   <footer class="foot">
     <div class="wrap">
       <ul class="foot-links">
-        <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Steam</a></li>
+        <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=home&amp;utm_content=footer">Steam</a></li>
         <li><a href="https://karamilabs.itch.io/flagconquest">Browser demo on itch.io</a></li>
         <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
         <li><a href="./presskit/">Press kit</a></li>
@@ -225,7 +227,7 @@
     </div>
   </footer>
 
-  <a class="btn btn-ghost wl-fixed" href="https://store.steampowered.com/app/4922890/Flag_Conquest/">Wishlist on Steam</a>
+  <a class="btn btn-ghost wl-fixed" href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=home&amp;utm_content=wishlist-fixed">Wishlist on Steam</a>
   <script src="./assets/js/site.js" defer></script>
 </body>
 </html>
