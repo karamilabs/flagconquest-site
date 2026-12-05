@@ -3,52 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Play Flag Conquest: Free Pixel Auto-Battler Demo in Your Browser</title>
-  <meta name="description" content="Play the free demo of Flag Conquest, a pixel auto-battler by one developer, in your browser. Your army fights on its own while you lead the hero through zones that each end in a boss.">
+  <title>Play Flag Conquest: Free Pixel Auto-Battler Browser Demo</title>
+  <meta name="description" content="Play the free browser demo of Flag Conquest, a side-scrolling pixel auto-battler roguelite. March through four forest and cavern zones and fight each boss.">
   <link rel="canonical" href="https://karamilabs.com/play/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0f0e14">
   <link rel="icon" type="image/png" href="../assets/img/icon-512.png">
   <link rel="apple-touch-icon" href="../assets/img/icon-512.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Flag Conquest">
-  <meta property="og:title" content="Play Flag Conquest, a pixel auto-battler with a free browser demo">
-  <meta property="og:description" content="Play the free demo of Flag Conquest, a pixel auto-battler by one developer, in your browser. Your army fights on its own while you lead the hero through zones that each end in a boss.">
+  <meta property="og:title" content="Play Flag Conquest: Free Pixel Auto-Battler Browser Demo">
+  <meta property="og:description" content="Play the free browser demo of Flag Conquest, a side-scrolling pixel auto-battler roguelite. March through four forest and cavern zones and fight each boss.">
   <meta property="og:url" content="https://karamilabs.com/play/">
-  <meta property="og:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
+  <meta property="og:image" content="https://karamilabs.com/assets/img/og-winter-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
+  <meta property="og:image:alt" content="The Flag Conquest title screen with soldiers in red winter caps and candy-striped flag poles">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Play Flag Conquest, a pixel auto-battler with a free browser demo">
-  <meta name="twitter:description" content="Play the free demo of Flag Conquest, a pixel auto-battler by one developer, in your browser. Your army fights on its own while you lead the hero through zones that each end in a boss.">
-  <meta name="twitter:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
-  <meta name="twitter:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
+  <meta name="twitter:site" content="@FlagConquest">
+  <meta name="twitter:title" content="Play Flag Conquest: Free Pixel Auto-Battler Browser Demo">
+  <meta name="twitter:description" content="Play the free browser demo of Flag Conquest, a side-scrolling pixel auto-battler roguelite. March through four forest and cavern zones and fight each boss.">
+  <meta name="twitter:image" content="https://karamilabs.com/assets/img/og-winter-1200x630.png">
+  <meta name="twitter:image:alt" content="The Flag Conquest title screen with soldiers in red winter caps and candy-striped flag poles">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Flag Conquest", "item": "https://karamilabs.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Free demo", "item": "https://karamilabs.com/play/" }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Play Flag Conquest: Free Browser Demo",
+        "url": "https://karamilabs.com/play/",
+        "description": "Play the free browser demo of Flag Conquest, a side-scrolling pixel auto-battler roguelite. March through four forest and cavern zones and fight each boss.",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@type": "VideoGame",
+          "@id": "https://karamilabs.com/#game",
+          "name": "Flag Conquest",
+          "url": "https://karamilabs.com/",
+          "image": "https://karamilabs.com/assets/img/og-1200x630.png",
+          "genre": ["Auto-battler", "Roguelite", "Side-scrolling", "Strategy", "Idle"],
+          "gamePlatform": ["Web browser", "PC"],
+          "operatingSystem": "Web browser, Windows",
+          "applicationCategory": "GameApplication",
+          "playMode": "SinglePlayer",
+          "author": { "@type": "Organization", "name": "Karami Labs", "url": "https://karamilabs.com/" },
+          "offers": {
+            "@type": "Offer",
+            "name": "Flag Conquest Free Browser Demo",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://karamilabs.com/play/"
+          },
+          "potentialAction": { "@type": "PlayGameAction", "target": "https://karamilabs.com/play/" }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Flag Conquest", "item": "https://karamilabs.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Free demo", "item": "https://karamilabs.com/play/" }
+        ]
+      }
     ]
   }
   </script>
   <style>
-    html, body { height: 100%; margin: 0; background: #0f0e14; overflow: hidden; }
-    body { display: flex; flex-direction: column; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-    .playbar { flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; padding: 6px 16px; background: #1a1826; border-bottom: 2px solid #34304a; font-size: .95rem; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; background: #0f0e14; color: #ece8dc; }
+    body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .playbar { height: 42px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px; background: #1a1826; border-bottom: 2px solid #34304a; font-size: .95rem; }
     .playbar a { color: #f0d77d; text-decoration: none; padding: 4px 0; }
     .playbar a:hover { text-decoration: underline; }
-    .playgame { flex: 1 1 auto; width: 100%; border: 0; display: block; background: #000; }
+    .playstage { height: calc(100vh - 42px); height: calc(100dvh - 42px); background: #000; }
+    .playgame { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+    .play-info { max-width: 960px; margin: 0 auto; padding: 28px 16px 36px; border-top: 2px solid #34304a; }
+    .play-info h1 { color: #e3c55b; font-size: 1.4rem; margin: 0 0 .5em; line-height: 1.25; }
+    .play-info p { margin: 0 0 .9em; max-width: 56em; color: #ece8dc; }
+    .play-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font-size: .95rem; }
+    .play-links a { color: #f0d77d; text-underline-offset: 3px; }
+    .play-links a:hover { color: #fff; }
   </style>
 </head>
 <body>
-  <nav class="playbar" aria-label="Play page">
-    <a href="../">Back to the site</a>
-    <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=play&amp;utm_content=wishlist-play-bar">Wishlist on Steam</a>
-  </nav>
-  <iframe class="playgame" src="game/?holiday=early" title="Flag Conquest demo" allow="fullscreen; autoplay; gamepad"></iframe>
-  <noscript><p style="color:#ece8dc;padding:16px">The demo needs JavaScript.</p></noscript>
+  <header>
+    <nav class="playbar" aria-label="Play page">
+      <a href="../">Back to the site</a>
+      <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=play&amp;utm_content=wishlist-play-bar">Wishlist on Steam</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="playstage">
+      <iframe class="playgame" src="game/?holiday=early" title="Flag Conquest free browser demo" allow="fullscreen; autoplay; gamepad"></iframe>
+      <noscript><p style="color:#ece8dc;padding:16px">The demo needs JavaScript.</p></noscript>
+    </div>
+    <section class="play-info" aria-labelledby="demo-title">
+      <h1 id="demo-title">Flag Conquest: Free Browser Demo</h1>
+      <p>Flag Conquest is a side-scrolling pixel auto-battler roguelite made by Karami Labs, one solo developer. Your army marches right and takes flags on its own while you walk the hero, fire skills and choose when to push or hold. This free demo covers four zones across the forest and the caverns, with a boss at the end of each.</p>
+      <p>Play with keyboard and mouse. Progress stays in your browser on karamilabs.com, and the demo uses PIN cloud saves so you can transfer progress to the full game. Planned for Steam Early Access at $4.99 USD.</p>
+      <p class="play-links">
+        <a href="../">Home</a>
+        <a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=play&amp;utm_content=wishlist-below-demo">Wishlist on Steam</a>
+        <a href="../devlog/">Dev diary</a>
+        <a href="../presskit/">Press kit</a>
+        <a href="https://discord.gg/UXASDwwqKe">Discord</a>
+        <a href="../privacy/">Privacy</a>
+      </p>
+    </section>
+  </main>
 </body>
 </html>

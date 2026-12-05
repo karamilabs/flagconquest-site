@@ -24,8 +24,10 @@
   if (winter) de.classList.add('winter');
   var pic = document.getElementById('playposter');
   if (pic) {
-    pic.src = winter ? pic.getAttribute('data-winter') : pic.getAttribute('data-plain');
-    if (winter) pic.alt = pic.getAttribute('data-alt-winter');
+    var targetSrc = winter ? pic.getAttribute('data-winter') : pic.getAttribute('data-plain');
+    var targetAlt = winter ? pic.getAttribute('data-alt-winter') : pic.getAttribute('data-alt-plain');
+    if (targetSrc && pic.getAttribute('src') !== targetSrc) pic.src = targetSrc;
+    if (targetAlt) pic.alt = targetAlt;
   }
   var btn = document.getElementById('playbtn'), box = document.getElementById('playbox'), fs = document.getElementById('fsbtn');
   if (btn && box && window.matchMedia) {

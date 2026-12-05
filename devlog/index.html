@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dev Diary: Why I am building Flag Conquest</title>
-  <meta name="description" content="The first Flag Conquest dev diary: where this pixel auto-battler came from, what a run feels like, the crossbows and the switch to pixel art.">
+  <meta name="description" content="First Flag Conquest dev diary: where this side-scrolling pixel auto-battler roguelite came from, what a run feels like, crossbows, and switching to pixel art.">
   <link rel="canonical" href="https://karamilabs.com/devlog/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#0f0e14">
@@ -12,17 +12,20 @@
   <link rel="apple-touch-icon" href="../assets/img/icon-512.png">
   <link rel="stylesheet" href="../assets/css/site.css">
   <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Flag Conquest">
+  <meta property="article:published_time" content="2026-11-30T12:00:00-05:00">
   <meta property="og:title" content="Dev Diary: Why I am building Flag Conquest">
-  <meta property="og:description" content="Where the game came from, what a run feels like, and what I got wrong.">
+  <meta property="og:description" content="Where this side-scrolling pixel auto-battler came from, what a run feels like, crossbows, and the switch to pixel art.">
   <meta property="og:url" content="https://karamilabs.com/devlog/">
   <meta property="og:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FlagConquest">
   <meta name="twitter:title" content="Dev Diary: Why I am building Flag Conquest">
-  <meta name="twitter:description" content="Where the game came from, what a run feels like, and what I got wrong.">
+  <meta name="twitter:description" content="Where this side-scrolling pixel auto-battler came from, what a run feels like, crossbows, and the switch to pixel art.">
   <meta name="twitter:image" content="https://karamilabs.com/assets/img/og-1200x630.png">
   <meta name="twitter:image:alt" content="Flag Conquest logo over a pixel army facing goblins and a giant purple eye">
   <script type="application/ld+json">
@@ -30,13 +33,32 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Dev Diary: Why I am building Flag Conquest",
-    "description": "The first Flag Conquest dev diary: where this pixel auto-battler came from, what a run feels like, the crossbows and the switch to pixel art.",
+    "description": "First Flag Conquest dev diary: where this side-scrolling pixel auto-battler roguelite came from, what a run feels like, crossbows, and switching to pixel art.",
+    "inLanguage": "en",
     "datePublished": "2026-11-30T12:00:00-05:00",
-    "image": "https://karamilabs.com/assets/img/og-1200x630.png",
-    "mainEntityOfPage": "https://karamilabs.com/devlog/",
+    "dateModified": "2026-12-05T12:00:00-05:00",
+    "image": [
+      "https://karamilabs.com/assets/img/og-1200x630.png",
+      "https://karamilabs.com/devlog/img/caverns-1920.webp",
+      "https://karamilabs.com/devlog/img/kingdom-1920.webp",
+      "https://karamilabs.com/devlog/img/crossbows-1920.webp",
+      "https://karamilabs.com/devlog/img/beforeafter-1920.webp",
+      "https://karamilabs.com/devlog/img/boss-1920.webp"
+    ],
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://karamilabs.com/devlog/" },
     "author": { "@type": "Organization", "name": "Karami Labs", "url": "https://karamilabs.com/" },
-    "publisher": { "@type": "Organization", "name": "Karami Labs" },
-    "about": { "@type": "VideoGame", "name": "Flag Conquest", "url": "https://karamilabs.com/" }
+    "publisher": {
+      "@type": "Organization",
+      "name": "Karami Labs",
+      "url": "https://karamilabs.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://karamilabs.com/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    "about": { "@type": "VideoGame", "@id": "https://karamilabs.com/#game", "name": "Flag Conquest", "url": "https://karamilabs.com/" }
   }
   </script>
   <script type="application/ld+json">
@@ -57,7 +79,7 @@
       <a class="brand" href="../"><img class="px" src="../assets/img/icon-64.png" width="32" height="32" alt="">Flag Conquest</a>
       <ul>
         <li><a href="../presskit/">Press kit</a></li>
-        <li><a href="../devlog/">Dev diary</a></li>
+        <li><a href="../devlog/" aria-current="page">Dev diary</a></li>
         <li><a href="../play/">Free demo</a></li>
       </ul>
     </nav>
@@ -66,7 +88,7 @@
   <main id="main" class="wrap page">
     <article class="diary">
       <header>
-        <p class="kicker">Dev diary 1</p>
+        <p class="kicker">Dev diary 1 &middot; <time datetime="2026-11-30">November 30, 2026</time></p>
         <h1>Dev Diary: Why I am building Flag Conquest</h1>
         <p class="lede">Where the game came from, what a run feels like, and what I got wrong.</p>
       </header>
@@ -104,14 +126,16 @@
 
       <aside class="diary-cta">
         <p><a class="btn" href="../play/">Play the free demo in your browser</a> <a class="btn btn-ghost" href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=devlog&amp;utm_content=wishlist-end-of-post">Wishlist on Steam</a></p>
+        <p class="small">Covering the game? Logos, 1920x1080 screenshots and clips are in the <a href="../presskit/">press kit</a>.</p>
       </aside>
     </article>
   </main>
   <footer class="foot">
     <div class="wrap">
       <ul class="foot-links">
+        <li><a href="../play/">Free browser demo</a></li>
         <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=devlog&amp;utm_content=footer">Steam</a></li>
-        <li><a href="https://karamilabs.itch.io/flagconquest">Browser demo on itch.io</a></li>
+        <li><a href="https://karamilabs.itch.io/flagconquest">itch.io demo</a></li>
         <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
         <li><a href="../presskit/">Press kit</a></li>
         <li><a href="../devlog/">Dev diary</a></li>
@@ -119,11 +143,11 @@
         <li><a href="../account-deletion/">Account deletion</a></li>
       </ul>
       <ul class="foot-links">
-        <li><a href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
-        <li><a href="https://www.tiktok.com/@karamilabs">TikTok</a></li>
-        <li><a href="https://bsky.app/profile/karamilabs.com">Bluesky</a></li>
-        <li><a href="https://x.com/FlagConquest">X</a></li>
-        <li><a href="https://www.instagram.com/playkaramilabs/">Instagram</a></li>
+        <li><a rel="me" href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
+        <li><a rel="me" href="https://www.tiktok.com/@karamilabs">TikTok</a></li>
+        <li><a rel="me" href="https://bsky.app/profile/karamilabs.com">Bluesky</a></li>
+        <li><a rel="me" href="https://x.com/FlagConquest">X</a></li>
+        <li><a rel="me" href="https://www.instagram.com/playkaramilabs/">Instagram</a></li>
       </ul>
       <p>Flag Conquest is made by Karami Labs, one developer. This site uses no cookies and no tracking of its own. The Steam box on the home page is loaded from Steam.</p>
     </div>

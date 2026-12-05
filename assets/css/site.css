@@ -44,7 +44,7 @@ p { margin: 0 0 1em; }
 .brand img { width: 32px; height: 32px; }
 .nav ul { list-style: none; display: flex; gap: 4px 18px; margin: 0; padding: 0; flex-wrap: wrap; }
 .nav ul a { color: var(--text); text-decoration: none; font-weight: 600; font-size: .95rem; }
-.nav ul a:hover { color: var(--gold); }
+.nav ul a:hover, .nav ul a[aria-current="page"] { color: var(--gold); }
 
 /* hero */
 .hero-band {
@@ -101,6 +101,10 @@ p { margin: 0 0 1em; }
 .shot a { display: block; border: 3px solid #000; background: #000; }
 .shot img { width: 100%; aspect-ratio: 16 / 9; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.faq-list { display: grid; gap: 16px; max-width: 48em; }
+.faq-item { border-top: 1px solid var(--line); padding-top: 14px; }
+.faq-item h3 { margin: 0 0 .35em; font-size: 1.08rem; }
+.faq-item p { margin: 0; }
 
 /* press kit */
 .facts { display: grid; grid-template-columns: 13em minmax(0, 1fr); gap: 0; margin: 0; border-top: 1px solid var(--line); }
