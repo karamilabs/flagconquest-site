@@ -89,13 +89,13 @@ p { margin: 0 0 1em; }
 }
 .head-row { display: flex; align-items: center; gap: 8px 32px; min-height: var(--head-h); }
 .wordmark {
-  display: inline-flex; align-items: center; gap: 10px; flex: none;
+  display: inline-flex; align-items: center; gap: .08em; flex: none;
   font: 800 1.12rem/1 var(--display); letter-spacing: .06em; text-transform: uppercase;
   color: #fff; text-decoration: none; white-space: nowrap;
 }
 .wordmark:hover { color: #fff; }
 .wordmark .wm-text span { color: var(--brand); }
-.wm-mark { width: 26px; height: 26px; flex: none; }
+.wm-mark { width: .98em; height: .98em; flex: none; margin-top: -.02em; } /* the K mark is the K of KARAMILABS */
 .wm-mark .wm-bar { fill: #fff; }
 .wm-mark .wm-arm { fill: var(--brand); }
 .main-nav ul { list-style: none; display: flex; gap: 4px 28px; margin: 0; padding: 0; }
