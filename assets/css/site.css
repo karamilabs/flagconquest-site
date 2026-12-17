@@ -519,6 +519,79 @@ html.winter .winter-only { display: block; }
   background: linear-gradient(var(--line), var(--line)) var(--gutter) 0 / calc(100% - 2 * var(--gutter)) 1px no-repeat; }
 .foot-base p { margin: 0; max-width: 60em; }
 
+/* ---------- how-to-play guides (/null-armada/how-to-play/, /flag-conquest/how-to-play/) ---------- */
+.actions .arrow-link + .arrow-link { margin-left: 24px; }
+.game-card .actions .arrow-link { margin-bottom: 10px; }
+.na-guide { --accent: var(--na-cyan); --accent-hi: #8ff3ff; --link: #8ff3ff; }
+.guide { max-width: calc(980px + 2 * var(--gutter)); padding-top: 44px; padding-bottom: 72px; }
+.guide-top h1 { font-size: clamp(1.8rem, 4.4vw, 2.9rem); line-height: 1.05; margin-bottom: .45em; }
+.guide-top .lede { color: #dcdbe6; margin-bottom: 1.1em; }
+.fc .guide-top .lede { color: var(--fc-text); }
+.guide h2 { font-size: clamp(1.35rem, 2.8vw, 1.9rem); scroll-margin-top: calc(var(--head-h) + 20px); }
+.guide h3 { font-size: 1.1rem; margin: 1.5em 0 .4em; }
+.guide p, .guide .list li { max-width: 46em; }
+.guide .list { padding-left: 1.3rem; margin: 0 0 1em; }
+.guide .list li { margin-bottom: .4em; }
+.guide .list li::marker { color: var(--accent); }
+.guide .actions { margin: 4px 0 0; }
+.na-guide main .btn { --btn-bg: var(--na-mag); color: #16020b; }
+.na-guide main .btn:hover { --btn-bg: #ff6aa8; color: #16020b; }
+.na-guide main .btn-ghost, .na-guide main .btn-ghost:hover { color: #fff; }
+.guide-fig { margin: 30px 0 4px; }
+.guide-fig img { width: 100%; border: 1px solid var(--line); background: #000; }
+.guide-fig figcaption { color: var(--muted); font-size: .92rem; margin-top: 10px; }
+.fc .guide-fig img { border: 3px solid #000; box-shadow: 0 0 0 2px var(--fc-line); }
+.fc .guide-fig figcaption { color: var(--fc-muted); }
+.toc { margin: 34px 0 0; padding: 20px 24px 14px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); }
+.toc .label { margin-bottom: 12px; }
+.toc ol { margin: 0; padding: 0 0 0 1.5rem; columns: 2; column-gap: 48px; }
+.toc li { margin: 0 0 7px; break-inside: avoid; }
+.toc li::marker { color: var(--accent); font-weight: 600; }
+.toc a { color: #fff; text-decoration: none; }
+.toc a:hover { color: var(--accent-hi); text-decoration: underline; }
+.fc .toc { background: var(--fc-bg-2); border: 3px solid #000; box-shadow: inset 4px 0 0 var(--gold), inset 0 0 0 2px var(--fc-line); }
+.fc .toc .label { color: var(--gold); font: 400 15px/1.4 var(--pixel); letter-spacing: .02em; }
+.fc .toc a { color: var(--fc-text); }
+.fc .toc a:hover { color: var(--gold-hi); }
+.na-guide .steps li { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--na-cyan); box-shadow: none; }
+.na-guide .steps li::before { font: 700 .95rem/1 var(--ui); letter-spacing: .1em; color: var(--na-cyan); }
+.na-guide .steps strong { color: #fff; }
+.guide .steps.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.guide-cards { list-style: none; padding: 0; margin: 18px 0 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.guide .guide-cards li { max-width: none; margin: 0; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--c, var(--accent)); padding: 16px 18px; font-size: 1rem; line-height: 1.55; }
+.guide-cards strong { display: block; color: #fff; font: 700 1.06rem/1.3 var(--ui); margin-bottom: 4px; }
+.fc .guide .guide-cards li { background: var(--fc-bg-2); border: 3px solid #000; box-shadow: inset 0 0 0 2px var(--fc-line); }
+.fc .guide-cards strong { color: var(--gold); }
+.keys { width: 100%; border-collapse: collapse; margin: 10px 0 20px; font-size: .98rem; line-height: 1.5; background: var(--panel); border: 1px solid var(--line); }
+.keys caption { text-align: left; font: 700 .78rem/1.2 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: #fff; padding: 0 0 10px; }
+.keys th, .keys td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.keys thead th { font: 700 .74rem/1.2 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); background: var(--panel-2); }
+.keys tbody th { width: 36%; font-weight: 600; color: #fff; }
+.keys tbody tr:last-child th, .keys tbody tr:last-child td { border-bottom: 0; }
+.fc .keys { background: var(--fc-bg-2); border: 3px solid #000; box-shadow: inset 0 0 0 2px var(--fc-line); }
+.fc .keys th, .fc .keys td { border-bottom-color: var(--fc-line); }
+.fc .keys caption { color: var(--gold); font: 400 15px/1.4 var(--pixel); letter-spacing: .02em; }
+.fc .keys thead th { background: var(--fc-bg-3); color: var(--gold); }
+.fc .keys tbody th { color: var(--fc-text); }
+kbd { display: inline-block; min-width: 1.7em; padding: 1px 7px; margin: 1px 0; font: 600 .82em/1.5 var(--ui); text-align: center; color: #fff; background: var(--panel-2); border: 1px solid var(--line-2); border-bottom-width: 3px; border-radius: 4px; white-space: nowrap; }
+.fc kbd { color: var(--gold); background: var(--fc-bg-3); border: 2px solid #000; border-radius: 0; box-shadow: inset 0 -3px 0 #000, inset 0 0 0 1px var(--gold-dark); padding: 1px 7px 3px; }
+.guide-cta { margin-top: 56px; padding: 26px 26px 16px; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--na-mag); }
+.guide-cta h2 { margin-top: 0; }
+.fc .guide-cta { background: var(--fc-bg-2); border: 3px solid #000; box-shadow: inset 0 0 0 2px var(--fc-line); }
+.na-guide .faq-item { background: var(--panel); border: 1px solid var(--line); box-shadow: none; }
+.guide .faq-item h3 { margin-top: 0; }
+.na-guide .faq-item h3 { color: #fff; }
+@media (max-width: 1100px) { .guide .steps.five { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .guide { padding-top: 28px; }
+  .toc { padding: 16px 16px 10px; }
+  .toc ol { columns: 1; }
+  .guide-cards, .guide .steps.five { grid-template-columns: minmax(0, 1fr); }
+  .keys { font-size: .93rem; }
+  .keys th, .keys td { padding: 9px 10px; }
+  .keys tbody th { width: 42%; }
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
   .dl-grid.art { grid-template-columns: repeat(3, minmax(0, 1fr)); }
