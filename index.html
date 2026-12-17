@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="./assets/img/karamilabs-icon.svg">
   <link rel="icon" type="image/png" href="./assets/img/karamilabs-icon-512.png">
   <link rel="apple-touch-icon" href="./assets/img/karamilabs-icon-512.png">
-  <link rel="preload" as="image" href="./assets/img/null-armada-lane-1200x500.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="./assets/video/null-armada-reel-poster.webp" fetchpriority="high">
   <link rel="preload" href="./assets/fonts/archivo-expanded-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/css/site.css?v=20261217b">
@@ -119,7 +119,11 @@
 
   <main id="main">
     <section class="feature" aria-labelledby="title">
-      <img class="feature-art" src="./assets/img/null-armada-lane-1200x500.webp" width="1200" height="500" fetchpriority="high" alt="A cyan ship and a magenta ship trading laser fire across a lane in Null Armada">
+      <video class="feature-art" style="object-position: 50% 50%" width="1440" height="600" autoplay muted loop playsinline disablepictureinpicture preload="auto" poster="./assets/video/null-armada-reel-poster.webp" aria-label="Null Armada gameplay: fleets of block-built ships fighting along the lanes">
+        <source src="./assets/video/null-armada-reel.webm" type="video/webm">
+        <source src="./assets/video/null-armada-reel.mp4" type="video/mp4">
+      </video>
+      <script>(function (v) { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } })(document.currentScript.previousElementSibling);</script>
       <div class="wrap feature-body">
         <div class="feature-main">
           <p class="eyebrow">Karamilabs presents <span class="pill pill-live">Out now, free</span></p>
