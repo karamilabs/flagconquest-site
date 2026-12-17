@@ -10,6 +10,8 @@
   <meta name="theme-color" content="#0f0e14">
   <link rel="icon" type="image/png" href="../assets/img/icon-512.png">
   <link rel="apple-touch-icon" href="../assets/img/icon-512.png">
+  <link rel="preload" href="../assets/fonts/archivo-expanded-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/css/site.css">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -32,24 +34,39 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Flag Conquest", "item": "https://karamilabs.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Account deletion", "item": "https://karamilabs.com/account-deletion/" }
+      { "@type": "ListItem", "position": 1, "name": "Karamilabs", "item": "https://karamilabs.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Flag Conquest", "item": "https://karamilabs.com/flag-conquest/" },
+      { "@type": "ListItem", "position": 3, "name": "Account deletion", "item": "https://karamilabs.com/account-deletion/" }
     ]
   }
   </script>
 </head>
-<body>
+<body class="fc">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <nav class="wrap nav" aria-label="Main">
-      <a class="brand" href="../"><img class="px" src="../assets/img/icon-64.png" width="32" height="32" alt="">Flag Conquest</a>
-      <ul>
-        <li><a href="../presskit/">Press kit</a></li>
-        <li><a href="../devlog/">Dev diary</a></li>
-        <li><a href="../play/">Free demo</a></li>
-      </ul>
-    </nav>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="wordmark" href="../" aria-label="Karamilabs home"><svg class="wm-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="wm-bar" d="M4 3h7v26H4z"/><path class="wm-arm" d="M13 16 22 3h8l-9 13 9 13h-8z"/></svg><span class="wm-text">Karami<span>labs</span></span></a>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="../#games">Games</a></li>
+          <li><a href="../#news">News</a></li>
+          <li><a href="../#about">Studio</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-sm head-cta" href="https://discord.gg/UXASDwwqKe">Discord</a>
+    </div>
   </header>
+  <nav class="game-nav" aria-label="Flag Conquest">
+    <div class="wrap">
+      <a class="game-nav-brand" href="../flag-conquest/"><img class="px" src="../assets/img/icon-64.png" width="28" height="28" alt="">Flag Conquest</a>
+      <ul>
+        <li><a href="../flag-conquest/">Overview</a></li>
+        <li><a class="demo-link" href="../play/">Free demo</a></li>
+        <li><a href="../devlog/">Dev diary</a></li>
+        <li><a href="../presskit/">Press kit</a></li>
+      </ul>
+    </div>
+  </nav>
 
   <main id="main" class="wrap page legal">
 
@@ -109,26 +126,52 @@
     <footer>Flag Conquest &middot; Account Deletion</footer>
   
   </main>
-  <footer class="foot">
-    <div class="wrap">
-      <ul class="foot-links">
-        <li><a href="../play/">Free browser demo</a></li>
-        <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=account-deletion&amp;utm_content=footer">Steam</a></li>
-        <li><a href="https://karamilabs.itch.io/flagconquest">itch.io demo</a></li>
-        <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
-        <li><a href="../presskit/">Press kit</a></li>
-        <li><a href="../devlog/">Dev diary</a></li>
-        <li><a href="../privacy/">Privacy</a></li>
-        <li><a href="../account-deletion/">Account deletion</a></li>
-      </ul>
-      <ul class="foot-links">
-        <li><a rel="me" href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
-        <li><a rel="me" href="https://www.tiktok.com/@karamilabs">TikTok</a></li>
-        <li><a rel="me" href="https://bsky.app/profile/karamilabs.com">Bluesky</a></li>
-        <li><a rel="me" href="https://x.com/FlagConquest">X</a></li>
-        <li><a rel="me" href="https://www.instagram.com/playkaramilabs/">Instagram</a></li>
-      </ul>
-      <p>Flag Conquest is made by Karami Labs, one developer. This site uses no cookies and no tracking of its own. The Steam box on the home page is loaded from Steam.</p>
+  <footer class="site-foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="../" aria-label="Karamilabs home"><svg class="wm-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="wm-bar" d="M4 3h7v26H4z"/><path class="wm-arm" d="M13 16 22 3h8l-9 13 9 13h-8z"/></svg><span class="wm-text">Karami<span>labs</span></span></a>
+        <p>A small indie studio making competitive games built around player creativity.</p>
+      </div>
+      <nav aria-label="Games">
+        <p class="foot-h">Games</p>
+        <ul>
+          <li><a class="ext" href="https://nullarmada.io/">Null Armada</a></li>
+          <li><a href="../flag-conquest/">Flag Conquest</a></li>
+          <li><a href="../play/">Free browser demo</a></li>
+          <li><a href="https://store.steampowered.com/app/4922890/Flag_Conquest/?utm_source=karamilabs.com&amp;utm_medium=website&amp;utm_campaign=account-deletion&amp;utm_content=footer">Steam</a></li>
+          <li><a href="https://karamilabs.itch.io/flagconquest">itch.io demo</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Studio">
+        <p class="foot-h">Studio</p>
+        <ul>
+          <li><a href="../#news">News</a></li>
+          <li><a href="../devlog/">Dev diary</a></li>
+          <li><a href="../presskit/">Press kit</a></li>
+          <li><a href="https://discord.gg/UXASDwwqKe">Discord</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Legal">
+        <p class="foot-h">Legal</p>
+        <ul>
+          <li><a href="../privacy/">Privacy</a></li>
+          <li><a href="../account-deletion/">Account deletion</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Follow">
+        <p class="foot-h">Follow</p>
+        <ul>
+          <li><a rel="me" href="https://www.youtube.com/@Karamilabs">YouTube</a></li>
+          <li><a rel="me" href="https://www.tiktok.com/@karamilabs">TikTok</a></li>
+          <li><a rel="me" href="https://bsky.app/profile/karamilabs.com">Bluesky</a></li>
+          <li><a rel="me" href="https://x.com/FlagConquest">X</a></li>
+          <li><a rel="me" href="https://www.instagram.com/playkaramilabs/">Instagram</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap foot-base">
+      <p>Flag Conquest is made by Karami Labs, one developer. This site uses no cookies and no tracking of its own. The Steam box on the Flag Conquest page is loaded from Steam.</p>
+      <p>&copy; 2026 Karamilabs</p>
     </div>
   </footer>
 
